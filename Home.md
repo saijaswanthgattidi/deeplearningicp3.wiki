@@ -16,12 +16,15 @@ Sai Jaswanth Gattidi
 
 ### 2. Add embedding layer to the model, did you experience any improvement
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/3.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/4.png)
+
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/5.png)
 
 ###  3. Apply the code on 20_newsgroup data set we worked in the previous classes from sklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,) 
 
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_3.PNG)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/7.png)
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/8.png)
 * We have 20 news groups and so i have given 20 as the number of neurons in the output dense layer.
 
 ### 4.Plot the loss and accuracy using history object
