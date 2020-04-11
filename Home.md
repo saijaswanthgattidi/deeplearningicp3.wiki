@@ -29,13 +29,13 @@ Sai Jaswanth Gattidi
 
 ### 4.Plot the loss and accuracy using history object
 
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_4.PNG)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/6.png)
 
 ### Bonus question 1.Predict over one sample of data and check what will be the prediction for that. 
 
 * The actual value and the predicted value are the same. So which means our model is working fine.
 
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_5.PNG)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/3.png)
 
 ### Bonus question 2.Plot loss and accuracy in Tensorboard
 
@@ -43,9 +43,6 @@ Sai Jaswanth Gattidi
 
 ![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_6.PNG)
 
-* Then I have installed the tensorboard
-
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_6(1).PNG)
 
 * Then I have used the tensorboard command to plot the loss and accuracy.
 
