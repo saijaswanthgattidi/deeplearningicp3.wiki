@@ -10,11 +10,13 @@ Sai Jaswanth Gattidi
 * Second is the version of the tensorboard.
 * Third mistake is that since we have 3 labels or classes we cannot use sigmoid. Sigmoid is used when we have 2 classes. So I have used softmax. 
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/2.png)
 
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/3.png)
 
 ### 2. Add embedding layer to the model, did you experience any improvement
 
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_2.PNG)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/3.png)
 
 ###  3. Apply the code on 20_newsgroup data set we worked in the previous classes from sklearn.datasets importfetch_20newsgroupsnewsgroups_train =fetch_20newsgroups(subset='train', shuffle=True, categories=categories,) 
 
