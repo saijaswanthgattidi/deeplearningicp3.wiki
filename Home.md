@@ -35,17 +35,11 @@ Sai Jaswanth Gattidi
 
 * The actual value and the predicted value are the same. So which means our model is working fine.
 
-![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/3.png)
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/8.png)
 
 ### Bonus question 2.Plot loss and accuracy in Tensorboard
 
-* Have loaded the logs into the specified folder(logs) in the drive and downloaded it into the local system.
-
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_6.PNG)
-
-
 * Then I have used the tensorboard command to plot the loss and accuracy.
 
-![](https://github.com/vishnuvardhanmanne/CS5590-Python-DL/blob/master/DL_ICP3/DL_ICP3_6(2).PNG)
-
+![](https://github.com/saijaswanthgattidi/deeplearningicp3/blob/master/deeplearningicp3/11.png)
 
